@@ -1,0 +1,1711 @@
+{
+  "generated_at": "2026-12-14T19:08:53+09:00",
+  "source": "https://snarfnet.github.io/keirin-data",
+  "date": "20261214",
+  "date_label": "2026年12月14日",
+  "note_title": "鉄脚博士の競輪予想｜2026年12月14日 松戸2R 発走16:22 本日の一押し10本",
+  "daily_proverb": {
+    "title": "三人寄れば文殊の知恵",
+    "meaning": "複数の考えを合わせれば、良い知恵が生まれる。",
+    "keirin": "脚質、直近成績、バンク傾向。この三つを合わせて初めて買い目に筋が通ります。"
+  },
+  "stats": {
+    "completed": 1702,
+    "win_count": 1082,
+    "win_rate": 63.6,
+    "trifecta_count": 125,
+    "trifecta_total": 1701,
+    "trifecta_rate": 7.3,
+    "trio_count": 306,
+    "trio_total": 1629,
+    "trio_rate": 18.8,
+    "exacta_count": 406,
+    "exacta_total": 1702,
+    "exacta_rate": 23.9,
+    "quinella_count": 529,
+    "quinella_total": 1702,
+    "quinella_rate": 31.1,
+    "wide_count": 883,
+    "wide_total": 1702,
+    "wide_rate": 51.9,
+    "frame_exacta_count": 4,
+    "frame_exacta_total": 63,
+    "frame_exacta_rate": 6.3,
+    "frame_quinella_count": 9,
+    "frame_quinella_total": 63,
+    "frame_quinella_rate": 14.3,
+    "investment": 856200,
+    "payout": 644960,
+    "profit": -211240,
+    "return_rate": 75.3
+  },
+  "previous": {
+    "date": "20261213",
+    "total": 10,
+    "tickets": 52,
+    "payout": 11620,
+    "wide_payout": 1000,
+    "hits": [
+      {
+        "venue": "玉野",
+        "race_no": 4,
+        "paybacks": [
+          {
+            "type": "3連複",
+            "payout": 290
+          },
+          {
+            "type": "ワイド",
+            "payout": 160
+          }
+        ],
+        "predicted": [
+          1,
+          3,
+          2
+        ],
+        "actual": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "venue": "奈良",
+        "race_no": 4,
+        "paybacks": [
+          {
+            "type": "3連単",
+            "payout": 1290
+          },
+          {
+            "type": "3連複",
+            "payout": 720
+          },
+          {
+            "type": "2車単",
+            "payout": 130
+          },
+          {
+            "type": "2車複",
+            "payout": 110
+          },
+          {
+            "type": "ワイド",
+            "payout": 100
+          }
+        ],
+        "predicted": [
+          1,
+          5,
+          2
+        ],
+        "actual": [
+          1,
+          5,
+          2
+        ]
+      },
+      {
+        "venue": "静岡",
+        "race_no": 5,
+        "paybacks": [
+          {
+            "type": "2車複",
+            "payout": 320
+          },
+          {
+            "type": "ワイド",
+            "payout": 160
+          }
+        ],
+        "predicted": [
+          1,
+          3,
+          6
+        ],
+        "actual": [
+          3,
+          1,
+          4
+        ]
+      },
+      {
+        "venue": "静岡",
+        "race_no": 4,
+        "paybacks": [
+          {
+            "type": "2車単",
+            "payout": 720
+          },
+          {
+            "type": "2車複",
+            "payout": 550
+          },
+          {
+            "type": "ワイド",
+            "payout": 230
+          }
+        ],
+        "predicted": [
+          1,
+          6,
+          4
+        ],
+        "actual": [
+          1,
+          6,
+          3
+        ]
+      },
+      {
+        "venue": "広島",
+        "race_no": 12,
+        "paybacks": [
+          {
+            "type": "3連単",
+            "payout": 3160
+          },
+          {
+            "type": "3連複",
+            "payout": 1650
+          },
+          {
+            "type": "2車単",
+            "payout": 530
+          },
+          {
+            "type": "2車複",
+            "payout": 380
+          },
+          {
+            "type": "ワイド",
+            "payout": 190
+          }
+        ],
+        "predicted": [
+          1,
+          3,
+          2
+        ],
+        "actual": [
+          1,
+          3,
+          2
+        ]
+      },
+      {
+        "venue": "玉野",
+        "race_no": 3,
+        "paybacks": [
+          {
+            "type": "2車単",
+            "payout": 490
+          },
+          {
+            "type": "2車複",
+            "payout": 280
+          },
+          {
+            "type": "ワイド",
+            "payout": 160
+          }
+        ],
+        "predicted": [
+          1,
+          3,
+          4
+        ],
+        "actual": [
+          1,
+          3,
+          6
+        ]
+      }
+    ]
+  },
+  "selection": {
+    "method": "tekkyaku_market_consensus",
+    "model_weight": 0.65,
+    "market_weight": 0.35,
+    "odds_races": 71,
+    "minimum_picks": 5,
+    "maximum_picks": 10
+  },
+  "predictions": [
+    {
+      "race_id": "202612143102",
+      "date": "20261214",
+      "venue": "松戸",
+      "venue_cd": "31",
+      "race_no": 2,
+      "start_time": "16:22",
+      "schedule_label": "ナイター",
+      "prediction": [
+        1,
+        3,
+        7
+      ],
+      "trifecta": [
+        1,
+        3,
+        7
+      ],
+      "trio": [
+        1,
+        3,
+        7
+      ],
+      "exacta": [
+        1,
+        3
+      ],
+      "quinella": [
+        1,
+        3
+      ],
+      "wide": [
+        1,
+        3
+      ],
+      "frame_exacta": [],
+      "frame_quinella": [],
+      "axis_name": "小川佑希也",
+      "axis_win_estimate": 60.0,
+      "raw_axis_win_probability": 86.9,
+      "axis_gap": 21.1,
+      "opponent_gap": 0.0,
+      "chaos_score": 0.0,
+      "model_order": [
+        1,
+        3,
+        7,
+        5,
+        4
+      ],
+      "market_order": [
+        1,
+        7,
+        3,
+        5,
+        6
+      ],
+      "market_axis_agreement": true,
+      "market_top3_agreement": 3,
+      "market_data_available": true,
+      "grade": "S",
+      "action_label": "買い",
+      "action_reason": "吾輩の赤鉛筆はここで止まった。小川佑希也から素直に入る。",
+      "story": "ぬるい茶を前にして見直した。こういうレースは人気より脚の置き場である。\nナイターの空気に浮かされず、番組の骨を見たい。\n小川佑希也は競走得点76.40、直近10走は1着5回・3着内9回、平均2.0着、脚質は逃型。ここを軸評価の土台にした。\n直近の決まり手記録は逃8回・捲2回。どの形で勝ち切っているかも指数へ入れた。\n鉄脚指数は小川佑希也122.4、浜田翔平101.3で差は21.1。相手筆頭は浜田翔平とした。\n松戸は333m、みなし直線38.2m。過去集計では差が37.5%で最多、この傾向と脚質の噛み合わせまで見た。\n小川佑希也は自分の仕事を知っている。こういう選手は予想の土台にしやすい。\n変なひねりは要らない。素直に見た者が、最後に少し笑う番組である。\n市場オッズの中心は1番。博士の軸と一致、上位3車の重なりは3車。",
+      "bank_profile": {
+        "bank": 333,
+        "races": 6939,
+        "rates": {
+          "差": 37.5,
+          "捲": 29.5,
+          "逃": 33.0
+        },
+        "opened_year": 1950,
+        "straight_m": 38.2,
+        "max_cant": "29度44分42秒",
+        "character": "一周が短い短走路。仕掛けの遅れと位置取りの差が響きやすい。",
+        "sources": [],
+        "insight": "集計上は差が最多。小川佑希也は逃タイプだけに、得意な形へ持ち込めるかが鍵になる。"
+      },
+      "quality": 172.0,
+      "reasons": [
+        "市場オッズの中心は1番。博士の軸と一致、上位3車の重なりは3車。",
+        "吾輩の赤鉛筆はここで止まった。小川佑希也から素直に入る。",
+        "小川佑希也は競走得点76.40、直近10走は1着5回・3着内9回、平均2.0着、脚質は逃型。ここを軸評価の土台にした。",
+        "直近の決まり手記録は逃8回・捲2回。どの形で勝ち切っているかも指数へ入れた。",
+        "鉄脚指数は小川佑希也122.4、浜田翔平101.3で差は21.1。相手筆頭は浜田翔平とした。",
+        "博士の軸は小川佑希也"
+      ],
+      "top_entries": [
+        {
+          "umaban": 1,
+          "waku": 1,
+          "name": "小川佑希也",
+          "score": 122.4,
+          "win_probability": 86.9,
+          "style": "逃",
+          "signals": [
+            "近況上位",
+            "コメント前向き",
+            "勝率上位",
+            "3着内安定"
+          ]
+        },
+        {
+          "umaban": 3,
+          "waku": 3,
+          "name": "浜田翔平",
+          "score": 101.3,
+          "win_probability": 3.9,
+          "style": "逃",
+          "signals": [
+            "コメント前向き"
+          ]
+        },
+        {
+          "umaban": 7,
+          "waku": 6,
+          "name": "窪田陽介",
+          "score": 101.3,
+          "win_probability": 3.9,
+          "style": "追",
+          "signals": [
+            "場相性あり"
+          ]
+        },
+        {
+          "umaban": 5,
+          "waku": 5,
+          "name": "山田圭二",
+          "score": 96.8,
+          "win_probability": 2.0,
+          "style": "追",
+          "signals": []
+        },
+        {
+          "umaban": 4,
+          "waku": 4,
+          "name": "水野悟志",
+          "score": 93.7,
+          "win_probability": 1.3,
+          "style": "追",
+          "signals": []
+        }
+      ],
+      "rank": 1,
+      "confidence_label": "合議本線"
+    },
+    {
+      "race_id": "202612143802",
+      "date": "20261214",
+      "venue": "静岡",
+      "venue_cd": "38",
+      "race_no": 2,
+      "start_time": "21:00",
+      "schedule_label": "ミッドナイト",
+      "prediction": [
+        1,
+        4,
+        5
+      ],
+      "trifecta": [
+        1,
+        4,
+        5
+      ],
+      "trio": [
+        1,
+        4,
+        5
+      ],
+      "exacta": [
+        1,
+        4
+      ],
+      "quinella": [
+        1,
+        4
+      ],
+      "wide": [
+        1,
+        4
+      ],
+      "frame_exacta": [],
+      "frame_quinella": [],
+      "axis_name": "坂本敏也",
+      "axis_win_estimate": 60.0,
+      "raw_axis_win_probability": 87.4,
+      "axis_gap": 22.3,
+      "opponent_gap": 2.1,
+      "chaos_score": 0.0,
+      "model_order": [
+        1,
+        4,
+        7,
+        3,
+        5
+      ],
+      "market_order": [
+        1,
+        2,
+        5,
+        4,
+        3
+      ],
+      "market_axis_agreement": true,
+      "market_top3_agreement": 2,
+      "market_data_available": true,
+      "grade": "S",
+      "action_label": "買い",
+      "action_reason": "ここで妙な小細工をすると、かえって外す。坂本敏也の頭を厚く見る。",
+      "story": "静岡の番組表を開いた瞬間、少し眉が動いた。これは捨て置けない。\n夜の番組は気配が軽い選手を買いたくなるが、ここは数字の芯を優先する。\n坂本敏也は競走得点71.25、直近10走は1着4回・3着内8回、平均2.4着、脚質は両型。ここを軸評価の土台にした。\n直近の決まり手記録は逃8回・捲2回。どの形で勝ち切っているかも指数へ入れた。\n鉄脚指数は坂本敏也122.1、畠山裕行99.7で差は22.3。相手筆頭は畠山裕行とした。\n静岡は400m、みなし直線56.4m。過去集計では差が49.6%で最多、この傾向と脚質の噛み合わせまで見た。\n脚の使い方を見ると、坂本敏也はこの並びで窮屈になりにくい。\n穴の影は濃くない。吾輩はここで無理に物語を作らない。\n市場オッズの中心は1番。博士の軸と一致、上位3車の重なりは2車。",
+      "bank_profile": {
+        "bank": 400,
+        "races": 7038,
+        "rates": {
+          "差": 49.6,
+          "捲": 29.5,
+          "逃": 20.7
+        },
+        "opened_year": 1953,
+        "straight_m": 56.4,
+        "max_cant": "30度43分22秒",
+        "character": "標準的な400m走路。脚質だけでなく、ラインと仕掛けどころを合わせて見たい。",
+        "sources": [],
+        "insight": "集計上は差が最多。坂本敏也は捲タイプだけに、得意な形へ持ち込めるかが鍵になる。"
+      },
+      "quality": 170.52,
+      "reasons": [
+        "市場オッズの中心は1番。博士の軸と一致、上位3車の重なりは2車。",
+        "ここで妙な小細工をすると、かえって外す。坂本敏也の頭を厚く見る。",
+        "坂本敏也は競走得点71.25、直近10走は1着4回・3着内8回、平均2.4着、脚質は両型。ここを軸評価の土台にした。",
+        "直近の決まり手記録は逃8回・捲2回。どの形で勝ち切っているかも指数へ入れた。",
+        "鉄脚指数は坂本敏也122.1、畠山裕行99.7で差は22.3。相手筆頭は畠山裕行とした。",
+        "博士の軸は坂本敏也"
+      ],
+      "top_entries": [
+        {
+          "umaban": 1,
+          "waku": 1,
+          "name": "坂本敏也",
+          "score": 122.1,
+          "win_probability": 87.4,
+          "style": "両",
+          "signals": []
+        },
+        {
+          "umaban": 4,
+          "waku": 4,
+          "name": "畠山裕行",
+          "score": 99.7,
+          "win_probability": 3.3,
+          "style": "追",
+          "signals": []
+        },
+        {
+          "umaban": 5,
+          "waku": 5,
+          "name": "亀井宏佳",
+          "score": 97.6,
+          "win_probability": 2.4,
+          "style": "追",
+          "signals": []
+        },
+        {
+          "umaban": 2,
+          "waku": 2,
+          "name": "丸山勝也",
+          "score": 96.9,
+          "win_probability": 2.1,
+          "style": "追",
+          "signals": [
+            "場相性あり"
+          ]
+        },
+        {
+          "umaban": 7,
+          "waku": 6,
+          "name": "梶應弘樹",
+          "score": 96.8,
+          "win_probability": 2.1,
+          "style": "追",
+          "signals": [
+            "近況上位"
+          ]
+        }
+      ],
+      "rank": 2,
+      "confidence_label": "合議本線"
+    },
+    {
+      "race_id": "202612143605",
+      "date": "20261214",
+      "venue": "小田原",
+      "venue_cd": "36",
+      "race_no": 5,
+      "start_time": "12:44",
+      "schedule_label": "デイ",
+      "prediction": [
+        2,
+        7,
+        3
+      ],
+      "trifecta": [
+        2,
+        7,
+        3
+      ],
+      "trio": [
+        2,
+        3,
+        7
+      ],
+      "exacta": [
+        2,
+        7
+      ],
+      "quinella": [
+        2,
+        7
+      ],
+      "wide": [
+        2,
+        7
+      ],
+      "frame_exacta": [],
+      "frame_quinella": [],
+      "axis_name": "山中秀将",
+      "axis_win_estimate": 60.0,
+      "raw_axis_win_probability": 87.4,
+      "axis_gap": 23.1,
+      "opponent_gap": 0.3,
+      "chaos_score": 0.0,
+      "model_order": [
+        2,
+        4,
+        3,
+        7,
+        6
+      ],
+      "market_order": [
+        2,
+        5,
+        7,
+        1,
+        3
+      ],
+      "market_axis_agreement": true,
+      "market_top3_agreement": 2,
+      "market_data_available": true,
+      "grade": "S",
+      "action_label": "買い",
+      "action_reason": "山中秀将の数字だけが、紙の上で妙に静かに光っている。ここは逆らわない。",
+      "story": "妙に整いすぎたレースより、少し癖のある番組の方が本音を出す。\n早めの時間帯は変に欲を出さず、形が見えるところから入る。\n山中秀将は競走得点89.75、直近10走は1着9回・3着内10回、平均1.2着、脚質は逃型。ここを軸評価の土台にした。\n直近の決まり手記録は逃2回・捲6回・差1回。どの形で勝ち切っているかも指数へ入れた。\n鉄脚指数は山中秀将122.3、高野信元99.2で差は23.1。相手筆頭は高野信元とした。\n小田原は333m、みなし直線36.1m。過去集計では差が43.5%で最多、この傾向と脚質の噛み合わせまで見た。\n山中秀将は自分の仕事を知っている。こういう選手は予想の土台にしやすい。\n穴の影は濃くない。吾輩はここで無理に物語を作らない。\n市場オッズの中心は2番。博士の軸と一致、上位3車の重なりは2車。",
+      "bank_profile": {
+        "bank": 333,
+        "races": 6092,
+        "rates": {
+          "差": 43.5,
+          "捲": 33.7,
+          "逃": 22.8
+        },
+        "opened_year": 1949,
+        "straight_m": 36.1,
+        "max_cant": "35度34分12秒",
+        "character": "一周が短い短走路。仕掛けの遅れと位置取りの差が響きやすい。",
+        "sources": [],
+        "insight": "集計上は差が最多。山中秀将は逃タイプだけに、得意な形へ持ち込めるかが鍵になる。"
+      },
+      "quality": 169.8,
+      "reasons": [
+        "市場オッズの中心は2番。博士の軸と一致、上位3車の重なりは2車。",
+        "山中秀将の数字だけが、紙の上で妙に静かに光っている。ここは逆らわない。",
+        "山中秀将は競走得点89.75、直近10走は1着9回・3着内10回、平均1.2着、脚質は逃型。ここを軸評価の土台にした。",
+        "直近の決まり手記録は逃2回・捲6回・差1回。どの形で勝ち切っているかも指数へ入れた。",
+        "鉄脚指数は山中秀将122.3、高野信元99.2で差は23.1。相手筆頭は高野信元とした。",
+        "博士の軸は山中秀将"
+      ],
+      "top_entries": [
+        {
+          "umaban": 2,
+          "waku": 2,
+          "name": "山中秀将",
+          "score": 122.3,
+          "win_probability": 87.4,
+          "style": "逃",
+          "signals": [
+            "近況上位",
+            "コメント前向き",
+            "勝率上位",
+            "3着内安定"
+          ]
+        },
+        {
+          "umaban": 7,
+          "waku": 6,
+          "name": "高野信元",
+          "score": 99.2,
+          "win_probability": 2.9,
+          "style": "逃",
+          "signals": [
+            "コメント前向き"
+          ]
+        },
+        {
+          "umaban": 3,
+          "waku": 3,
+          "name": "曽我圭佑",
+          "score": 98.9,
+          "win_probability": 2.8,
+          "style": "逃",
+          "signals": [
+            "コメント前向き"
+          ]
+        },
+        {
+          "umaban": 4,
+          "waku": 4,
+          "name": "小林圭介",
+          "score": 98.4,
+          "win_probability": 2.6,
+          "style": "追",
+          "signals": [
+            "場相性あり",
+            "勝率上位"
+          ]
+        },
+        {
+          "umaban": 5,
+          "waku": 5,
+          "name": "小野裕次",
+          "score": 96.2,
+          "win_probability": 1.9,
+          "style": "追",
+          "signals": []
+        }
+      ],
+      "rank": 3,
+      "confidence_label": "合議本線"
+    },
+    {
+      "race_id": "202612146206",
+      "date": "20261214",
+      "venue": "広島",
+      "venue_cd": "62",
+      "race_no": 6,
+      "start_time": "13:23",
+      "schedule_label": "デイ",
+      "prediction": [
+        7,
+        1,
+        3
+      ],
+      "trifecta": [
+        7,
+        1,
+        3
+      ],
+      "trio": [
+        1,
+        3,
+        7
+      ],
+      "exacta": [
+        7,
+        1
+      ],
+      "quinella": [
+        1,
+        7
+      ],
+      "wide": [
+        7,
+        1
+      ],
+      "frame_exacta": [],
+      "frame_quinella": [],
+      "axis_name": "一戸康宏",
+      "axis_win_estimate": 60.0,
+      "raw_axis_win_probability": 86.9,
+      "axis_gap": 22.0,
+      "opponent_gap": 1.1,
+      "chaos_score": 0.0,
+      "model_order": [
+        7,
+        1,
+        3,
+        6,
+        2
+      ],
+      "market_order": [
+        7,
+        2,
+        3,
+        1,
+        5
+      ],
+      "market_axis_agreement": true,
+      "market_top3_agreement": 2,
+      "market_data_available": true,
+      "grade": "S",
+      "action_label": "買い",
+      "action_reason": "出走表を三度見ても、最後は一戸康宏に戻る。軸はここである。",
+      "story": "朝から出走表を眺めていたが、広島のこの番組はじわじわ味が出る。\n日中の番組は淡々とした顔をしている。こういう時ほど基本が効く。\n一戸康宏は競走得点102.95、直近10走は1着3回・3着内8回、平均2.6着、脚質は両型。ここを軸評価の土台にした。\n直近の決まり手記録は逃1回・捲7回・差2回。どの形で勝ち切っているかも指数へ入れた。\n鉄脚指数は一戸康宏122.1、明田春喜100.2で差は22.0。相手筆頭は明田春喜とした。\n広島は400m、みなし直線57.9m。過去集計では差が52.8%で最多、この傾向と脚質の噛み合わせまで見た。\n一戸康宏の脚質なら、流れが少し早くても我慢が利く。\n荒れ気配は強くない。こういう日は素直さがいちばん怖い武器になる。\n市場オッズの中心は7番。博士の軸と一致、上位3車の重なりは2車。",
+      "bank_profile": {
+        "bank": 400,
+        "races": 4660,
+        "rates": {
+          "差": 52.8,
+          "捲": 27.8,
+          "逃": 19.4
+        },
+        "opened_year": 1952,
+        "straight_m": 57.9,
+        "max_cant": "32度31分40秒",
+        "character": "標準的な400m走路。脚質だけでなく、ラインと仕掛けどころを合わせて見たい。",
+        "sources": [],
+        "insight": "集計上は差が最多。一戸康宏は捲タイプだけに、得意な形へ持ち込めるかが鍵になる。"
+      },
+      "quality": 168.27,
+      "reasons": [
+        "市場オッズの中心は7番。博士の軸と一致、上位3車の重なりは2車。",
+        "出走表を三度見ても、最後は一戸康宏に戻る。軸はここである。",
+        "一戸康宏は競走得点102.95、直近10走は1着3回・3着内8回、平均2.6着、脚質は両型。ここを軸評価の土台にした。",
+        "直近の決まり手記録は逃1回・捲7回・差2回。どの形で勝ち切っているかも指数へ入れた。",
+        "鉄脚指数は一戸康宏122.1、明田春喜100.2で差は22.0。相手筆頭は明田春喜とした。",
+        "博士の軸は一戸康宏"
+      ],
+      "top_entries": [
+        {
+          "umaban": 7,
+          "waku": 6,
+          "name": "一戸康宏",
+          "score": 122.1,
+          "win_probability": 86.9,
+          "style": "両",
+          "signals": [
+            "コメント前向き",
+            "勝率上位"
+          ]
+        },
+        {
+          "umaban": 1,
+          "waku": 1,
+          "name": "明田春喜",
+          "score": 100.2,
+          "win_probability": 3.4,
+          "style": "追",
+          "signals": []
+        },
+        {
+          "umaban": 3,
+          "waku": 3,
+          "name": "木村幸希",
+          "score": 99.1,
+          "win_probability": 2.9,
+          "style": "両",
+          "signals": []
+        },
+        {
+          "umaban": 2,
+          "waku": 2,
+          "name": "小林潤二",
+          "score": 99.0,
+          "win_probability": 2.9,
+          "style": "追",
+          "signals": []
+        },
+        {
+          "umaban": 6,
+          "waku": 6,
+          "name": "角田光",
+          "score": 95.4,
+          "win_probability": 1.7,
+          "style": "逃",
+          "signals": [
+            "コメント前向き"
+          ]
+        }
+      ],
+      "rank": 4,
+      "confidence_label": "合議本線"
+    },
+    {
+      "race_id": "202612143105",
+      "date": "20261214",
+      "venue": "松戸",
+      "venue_cd": "31",
+      "race_no": 5,
+      "start_time": "17:37",
+      "schedule_label": "ナイター",
+      "prediction": [
+        4,
+        2,
+        7
+      ],
+      "trifecta": [
+        4,
+        2,
+        7
+      ],
+      "trio": [
+        2,
+        4,
+        7
+      ],
+      "exacta": [
+        4,
+        2
+      ],
+      "quinella": [
+        2,
+        4
+      ],
+      "wide": [
+        4,
+        2
+      ],
+      "frame_exacta": [],
+      "frame_quinella": [],
+      "axis_name": "高木萌那",
+      "axis_win_estimate": 60.0,
+      "raw_axis_win_probability": 82.0,
+      "axis_gap": 16.2,
+      "opponent_gap": 5.0,
+      "chaos_score": 0.0,
+      "model_order": [
+        4,
+        2,
+        7,
+        6,
+        1
+      ],
+      "market_order": [
+        4,
+        2,
+        7,
+        6,
+        1
+      ],
+      "market_axis_agreement": true,
+      "market_top3_agreement": 3,
+      "market_data_available": true,
+      "grade": "S",
+      "action_label": "買い",
+      "action_reason": "出走表を三度見ても、最後は高木萌那に戻る。軸はここである。",
+      "story": "何度も紙片に書いたが、最後に残ったのはこの並びだった。\n灯りの下では脚色がよく見える。だが吾輩は、最後に残る形を見る。\n高木萌那は競走得点56.68、直近10走は1着7回・3着内10回、平均1.5着、脚質は逃型。ここを軸評価の土台にした。\n直近の決まり手記録は捲8回・差2回。どの形で勝ち切っているかも指数へ入れた。\n鉄脚指数は高木萌那121.0、吉村早耶香104.8で差は16.2。相手筆頭は吉村早耶香とした。\n松戸は333m、みなし直線38.2m。過去集計では差が37.5%で最多、この傾向と脚質の噛み合わせまで見た。\n高木萌那の脚質なら、流れが少し早くても我慢が利く。\n荒れ気配は強くない。こういう日は素直さがいちばん怖い武器になる。\n市場オッズの中心は4番。博士の軸と一致、上位3車の重なりは3車。",
+      "bank_profile": {
+        "bank": 333,
+        "races": 6939,
+        "rates": {
+          "差": 37.5,
+          "捲": 29.5,
+          "逃": 33.0
+        },
+        "opened_year": 1950,
+        "straight_m": 38.2,
+        "max_cant": "29度44分42秒",
+        "character": "一周が短い短走路。仕掛けの遅れと位置取りの差が響きやすい。",
+        "sources": [],
+        "insight": "集計上は差が最多。高木萌那は逃タイプだけに、得意な形へ持ち込めるかが鍵になる。"
+      },
+      "quality": 163.73,
+      "reasons": [
+        "市場オッズの中心は4番。博士の軸と一致、上位3車の重なりは3車。",
+        "出走表を三度見ても、最後は高木萌那に戻る。軸はここである。",
+        "高木萌那は競走得点56.68、直近10走は1着7回・3着内10回、平均1.5着、脚質は逃型。ここを軸評価の土台にした。",
+        "直近の決まり手記録は捲8回・差2回。どの形で勝ち切っているかも指数へ入れた。",
+        "鉄脚指数は高木萌那121.0、吉村早耶香104.8で差は16.2。相手筆頭は吉村早耶香とした。",
+        "博士の軸は高木萌那"
+      ],
+      "top_entries": [
+        {
+          "umaban": 4,
+          "waku": 4,
+          "name": "高木萌那",
+          "score": 121.0,
+          "win_probability": 82.0,
+          "style": "逃",
+          "signals": [
+            "近況上位",
+            "コメント前向き",
+            "勝率上位",
+            "3着内安定"
+          ]
+        },
+        {
+          "umaban": 2,
+          "waku": 2,
+          "name": "吉村早耶香",
+          "score": 104.8,
+          "win_probability": 7.6,
+          "style": "両",
+          "signals": [
+            "場相性あり",
+            "コメント前向き",
+            "3着内安定"
+          ]
+        },
+        {
+          "umaban": 7,
+          "waku": 6,
+          "name": "田中まい",
+          "score": 99.8,
+          "win_probability": 3.6,
+          "style": "両",
+          "signals": [
+            "場相性あり",
+            "コメント前向き"
+          ]
+        },
+        {
+          "umaban": 6,
+          "waku": 6,
+          "name": "東美月",
+          "score": 97.4,
+          "win_probability": 2.5,
+          "style": "両",
+          "signals": [
+            "コメント前向き"
+          ]
+        },
+        {
+          "umaban": 1,
+          "waku": 1,
+          "name": "枝光美奈",
+          "score": 97.0,
+          "win_probability": 2.4,
+          "style": "両",
+          "signals": [
+            "コメント前向き"
+          ]
+        }
+      ],
+      "rank": 5,
+      "confidence_label": "合議本線"
+    },
+    {
+      "race_id": "202612145311",
+      "date": "20261214",
+      "venue": "奈良",
+      "venue_cd": "53",
+      "race_no": 11,
+      "start_time": "20:01",
+      "schedule_label": "ナイター",
+      "prediction": [
+        7,
+        1,
+        3
+      ],
+      "trifecta": [
+        7,
+        1,
+        3
+      ],
+      "trio": [
+        1,
+        3,
+        7
+      ],
+      "exacta": [
+        7,
+        1
+      ],
+      "quinella": [
+        1,
+        7
+      ],
+      "wide": [
+        7,
+        1
+      ],
+      "frame_exacta": [],
+      "frame_quinella": [],
+      "axis_name": "杉浦侑吾",
+      "axis_win_estimate": 60.0,
+      "raw_axis_win_probability": 80.5,
+      "axis_gap": 14.9,
+      "opponent_gap": 5.1,
+      "chaos_score": 0.0,
+      "model_order": [
+        7,
+        1,
+        3,
+        5,
+        2
+      ],
+      "market_order": [
+        7,
+        3,
+        1,
+        4,
+        5
+      ],
+      "market_axis_agreement": true,
+      "market_top3_agreement": 3,
+      "market_data_available": true,
+      "grade": "S",
+      "action_label": "買い",
+      "action_reason": "吾輩の赤鉛筆はここで止まった。杉浦侑吾から素直に入る。",
+      "story": "数字は無口だが、時々こちらをじっと見る。今日のこの番組がそれである。\nナイターの空気に浮かされず、番組の骨を見たい。\n杉浦侑吾は競走得点110.74、直近10走は1着5回・3着内10回、平均1.6着、脚質は逃型。ここを軸評価の土台にした。\n直近の決まり手記録は逃6回・捲3回・差1回。どの形で勝ち切っているかも指数へ入れた。\n鉄脚指数は杉浦侑吾120.5、東矢圭吾105.6で差は14.9。相手筆頭は東矢圭吾とした。\n奈良は333m、みなし直線38m。過去集計では差が39.1%で最多、この傾向と脚質の噛み合わせまで見た。\n杉浦侑吾の脚質なら、流れが少し早くても我慢が利く。\n変なひねりは要らない。素直に見た者が、最後に少し笑う番組である。\n市場オッズの中心は7番。博士の軸と一致、上位3車の重なりは3車。",
+      "bank_profile": {
+        "bank": 333,
+        "races": 10630,
+        "rates": {
+          "差": 39.1,
+          "捲": 29.6,
+          "逃": 31.3
+        },
+        "opened_year": 1950,
+        "straight_m": 38.0,
+        "max_cant": "33度25分47秒",
+        "character": "一周が短い短走路。仕掛けの遅れと位置取りの差が響きやすい。",
+        "sources": [],
+        "insight": "集計上は差が最多。杉浦侑吾は逃タイプだけに、得意な形へ持ち込めるかが鍵になる。"
+      },
+      "quality": 159.99,
+      "reasons": [
+        "市場オッズの中心は7番。博士の軸と一致、上位3車の重なりは3車。",
+        "吾輩の赤鉛筆はここで止まった。杉浦侑吾から素直に入る。",
+        "杉浦侑吾は競走得点110.74、直近10走は1着5回・3着内10回、平均1.6着、脚質は逃型。ここを軸評価の土台にした。",
+        "直近の決まり手記録は逃6回・捲3回・差1回。どの形で勝ち切っているかも指数へ入れた。",
+        "鉄脚指数は杉浦侑吾120.5、東矢圭吾105.6で差は14.9。相手筆頭は東矢圭吾とした。",
+        "博士の軸は杉浦侑吾"
+      ],
+      "top_entries": [
+        {
+          "umaban": 7,
+          "waku": 6,
+          "name": "杉浦侑吾",
+          "score": 120.5,
+          "win_probability": 80.5,
+          "style": "逃",
+          "signals": [
+            "近況上位",
+            "コメント前向き",
+            "3着内安定"
+          ]
+        },
+        {
+          "umaban": 1,
+          "waku": 1,
+          "name": "東矢圭吾",
+          "score": 105.6,
+          "win_probability": 9.0,
+          "style": "逃",
+          "signals": [
+            "コメント前向き"
+          ]
+        },
+        {
+          "umaban": 3,
+          "waku": 3,
+          "name": "恩田淳平",
+          "score": 100.6,
+          "win_probability": 4.3,
+          "style": "追",
+          "signals": []
+        },
+        {
+          "umaban": 5,
+          "waku": 5,
+          "name": "高橋晋也",
+          "score": 96.2,
+          "win_probability": 2.2,
+          "style": "逃",
+          "signals": [
+            "コメント前向き"
+          ]
+        },
+        {
+          "umaban": 4,
+          "waku": 4,
+          "name": "園田匠",
+          "score": 93.5,
+          "win_probability": 1.5,
+          "style": "追",
+          "signals": []
+        }
+      ],
+      "rank": 6,
+      "confidence_label": "合議本線"
+    },
+    {
+      "race_id": "202612146108",
+      "date": "20261214",
+      "venue": "玉野",
+      "venue_cd": "61",
+      "race_no": 8,
+      "start_time": "23:10",
+      "schedule_label": "ミッドナイト",
+      "prediction": [
+        1,
+        2,
+        4
+      ],
+      "trifecta": [
+        1,
+        2,
+        4
+      ],
+      "trio": [
+        1,
+        2,
+        4
+      ],
+      "exacta": [
+        1,
+        2
+      ],
+      "quinella": [
+        1,
+        2
+      ],
+      "wide": [
+        1,
+        2
+      ],
+      "frame_exacta": [],
+      "frame_quinella": [],
+      "axis_name": "渡邊諒馬",
+      "axis_win_estimate": 60.0,
+      "raw_axis_win_probability": 76.0,
+      "axis_gap": 11.3,
+      "opponent_gap": 10.9,
+      "chaos_score": 0.0,
+      "model_order": [
+        1,
+        2,
+        6,
+        4,
+        3
+      ],
+      "market_order": [
+        1,
+        2,
+        4,
+        3,
+        6
+      ],
+      "market_axis_agreement": true,
+      "market_top3_agreement": 3,
+      "market_data_available": true,
+      "grade": "S",
+      "action_label": "買い",
+      "action_reason": "渡邊諒馬の数字だけが、紙の上で妙に静かに光っている。ここは逆らわない。",
+      "story": "妙に整いすぎたレースより、少し癖のある番組の方が本音を出す。\n夜の番組は気配が軽い選手を買いたくなるが、ここは数字の芯を優先する。\n渡邊諒馬は競走得点80.11、直近10走は1着8回・3着内10回、平均1.3着、脚質は逃型。ここを軸評価の土台にした。\n直近の決まり手記録は逃4回・捲5回。どの形で勝ち切っているかも指数へ入れた。\n鉄脚指数は渡邊諒馬119.9、庄子琢心108.6で差は11.3。相手筆頭は庄子琢心とした。\n玉野は400m、みなし直線47.9m。過去集計では差が47.3%で最多、この傾向と脚質の噛み合わせまで見た。\n渡邊諒馬の脚質なら、流れが少し早くても我慢が利く。\n穴の影は濃くない。吾輩はここで無理に物語を作らない。\n市場オッズの中心は1番。博士の軸と一致、上位3車の重なりは3車。",
+      "bank_profile": {
+        "bank": 400,
+        "races": 14030,
+        "rates": {
+          "差": 47.3,
+          "捲": 29.7,
+          "逃": 22.8
+        },
+        "opened_year": 1950,
+        "straight_m": 47.9,
+        "max_cant": "30度37分33秒",
+        "character": "標準的な400m走路。脚質だけでなく、ラインと仕掛けどころを合わせて見たい。",
+        "sources": [],
+        "insight": "集計上は差が最多。渡邊諒馬は逃タイプだけに、得意な形へ持ち込めるかが鍵になる。"
+      },
+      "quality": 155.09,
+      "reasons": [
+        "市場オッズの中心は1番。博士の軸と一致、上位3車の重なりは3車。",
+        "渡邊諒馬の数字だけが、紙の上で妙に静かに光っている。ここは逆らわない。",
+        "渡邊諒馬は競走得点80.11、直近10走は1着8回・3着内10回、平均1.3着、脚質は逃型。ここを軸評価の土台にした。",
+        "直近の決まり手記録は逃4回・捲5回。どの形で勝ち切っているかも指数へ入れた。",
+        "鉄脚指数は渡邊諒馬119.9、庄子琢心108.6で差は11.3。相手筆頭は庄子琢心とした。",
+        "博士の軸は渡邊諒馬"
+      ],
+      "top_entries": [
+        {
+          "umaban": 1,
+          "waku": 1,
+          "name": "渡邊諒馬",
+          "score": 119.9,
+          "win_probability": 76.0,
+          "style": "逃",
+          "signals": [
+            "近況上位",
+            "コメント前向き",
+            "勝率上位",
+            "3着内安定"
+          ]
+        },
+        {
+          "umaban": 2,
+          "waku": 2,
+          "name": "庄子琢心",
+          "score": 108.6,
+          "win_probability": 14.4,
+          "style": "逃",
+          "signals": [
+            "近況上位",
+            "コメント前向き",
+            "勝率上位",
+            "3着内安定"
+          ]
+        },
+        {
+          "umaban": 4,
+          "waku": 4,
+          "name": "舟山佑京",
+          "score": 97.7,
+          "win_probability": 2.9,
+          "style": "逃",
+          "signals": [
+            "コメント前向き",
+            "3着内安定"
+          ]
+        },
+        {
+          "umaban": 6,
+          "waku": 6,
+          "name": "鶴健志",
+          "score": 97.4,
+          "win_probability": 2.8,
+          "style": "逃",
+          "signals": [
+            "コメント前向き"
+          ]
+        },
+        {
+          "umaban": 3,
+          "waku": 3,
+          "name": "塩川真一郎",
+          "score": 94.9,
+          "win_probability": 1.9,
+          "style": "追",
+          "signals": [
+            "場相性あり",
+            "3着内安定"
+          ]
+        }
+      ],
+      "rank": 7,
+      "confidence_label": "合議本線"
+    },
+    {
+      "race_id": "202612145301",
+      "date": "20261214",
+      "venue": "奈良",
+      "venue_cd": "53",
+      "race_no": 1,
+      "start_time": "15:45",
+      "schedule_label": "デイ",
+      "prediction": [
+        4,
+        1,
+        3
+      ],
+      "trifecta": [
+        4,
+        1,
+        3
+      ],
+      "trio": [
+        1,
+        3,
+        4
+      ],
+      "exacta": [
+        4,
+        1
+      ],
+      "quinella": [
+        1,
+        4
+      ],
+      "wide": [
+        4,
+        1
+      ],
+      "frame_exacta": [],
+      "frame_quinella": [],
+      "axis_name": "水谷将司",
+      "axis_win_estimate": 60.0,
+      "raw_axis_win_probability": 81.6,
+      "axis_gap": 16.2,
+      "opponent_gap": 2.4,
+      "chaos_score": 0.0,
+      "model_order": [
+        4,
+        3,
+        1,
+        2,
+        7
+      ],
+      "market_order": [
+        4,
+        1,
+        7,
+        3,
+        6
+      ],
+      "market_axis_agreement": true,
+      "market_top3_agreement": 2,
+      "market_data_available": true,
+      "grade": "S",
+      "action_label": "買い",
+      "action_reason": "出走表を三度見ても、最後は水谷将司に戻る。軸はここである。",
+      "story": "世間は忙しいが、吾輩の一日は出走表で始まる。この一戦は足を止めて見たい。\n日中の番組は淡々とした顔をしている。こういう時ほど基本が効く。\n水谷将司は競走得点90.08、直近10走は1着4回・3着内8回、平均2.4着、脚質は追型。ここを軸評価の土台にした。\n直近の決まり手記録は差9回。どの形で勝ち切っているかも指数へ入れた。\n鉄脚指数は水谷将司120.9、泉谷元樹104.6で差は16.2。相手筆頭は泉谷元樹とした。\n奈良は333m、みなし直線38m。過去集計では差が39.1%で最多、この傾向と脚質の噛み合わせまで見た。\n水谷将司は自分の仕事を知っている。こういう選手は予想の土台にしやすい。\n荒れ気配は強くない。こういう日は素直さがいちばん怖い武器になる。\n市場オッズの中心は4番。博士の軸と一致、上位3車の重なりは2車。",
+      "bank_profile": {
+        "bank": 333,
+        "races": 10630,
+        "rates": {
+          "差": 39.1,
+          "捲": 29.6,
+          "逃": 31.3
+        },
+        "opened_year": 1950,
+        "straight_m": 38.0,
+        "max_cant": "33度25分47秒",
+        "character": "一周が短い短走路。仕掛けの遅れと位置取りの差が響きやすい。",
+        "sources": [],
+        "insight": "集計上は差が最も多い。水谷将司の脚質とバンク傾向が重なる点を買う。"
+      },
+      "quality": 154.68,
+      "reasons": [
+        "市場オッズの中心は4番。博士の軸と一致、上位3車の重なりは2車。",
+        "出走表を三度見ても、最後は水谷将司に戻る。軸はここである。",
+        "水谷将司は競走得点90.08、直近10走は1着4回・3着内8回、平均2.4着、脚質は追型。ここを軸評価の土台にした。",
+        "直近の決まり手記録は差9回。どの形で勝ち切っているかも指数へ入れた。",
+        "鉄脚指数は水谷将司120.9、泉谷元樹104.6で差は16.2。相手筆頭は泉谷元樹とした。",
+        "博士の軸は水谷将司"
+      ],
+      "top_entries": [
+        {
+          "umaban": 4,
+          "waku": 4,
+          "name": "水谷将司",
+          "score": 120.9,
+          "win_probability": 81.6,
+          "style": "追",
+          "signals": [
+            "勝率上位",
+            "3着内安定"
+          ]
+        },
+        {
+          "umaban": 1,
+          "waku": 1,
+          "name": "泉谷元樹",
+          "score": 104.6,
+          "win_probability": 7.5,
+          "style": "逃",
+          "signals": [
+            "コメント前向き"
+          ]
+        },
+        {
+          "umaban": 3,
+          "waku": 3,
+          "name": "池邉聖",
+          "score": 102.2,
+          "win_probability": 5.3,
+          "style": "逃",
+          "signals": [
+            "コメント前向き"
+          ]
+        },
+        {
+          "umaban": 7,
+          "waku": 6,
+          "name": "藤原亮太",
+          "score": 95.1,
+          "win_probability": 1.8,
+          "style": "両",
+          "signals": []
+        },
+        {
+          "umaban": 2,
+          "waku": 2,
+          "name": "阿部功",
+          "score": 94.3,
+          "win_probability": 1.7,
+          "style": "追",
+          "signals": []
+        }
+      ],
+      "rank": 8,
+      "confidence_label": "合議本線"
+    },
+    {
+      "race_id": "202612142803",
+      "date": "20261214",
+      "venue": "立川",
+      "venue_cd": "28",
+      "race_no": 3,
+      "start_time": "09:31",
+      "schedule_label": "デイ",
+      "prediction": [
+        2,
+        1,
+        3
+      ],
+      "trifecta": [
+        2,
+        1,
+        3
+      ],
+      "trio": [
+        1,
+        2,
+        3
+      ],
+      "exacta": [
+        2,
+        1
+      ],
+      "quinella": [
+        1,
+        2
+      ],
+      "wide": [
+        2,
+        1
+      ],
+      "frame_exacta": [],
+      "frame_quinella": [],
+      "axis_name": "森川康輔",
+      "axis_win_estimate": 60.0,
+      "raw_axis_win_probability": 78.3,
+      "axis_gap": 15.6,
+      "opponent_gap": 0.4,
+      "chaos_score": 4.7,
+      "model_order": [
+        2,
+        1,
+        3,
+        5,
+        4
+      ],
+      "market_order": [
+        2,
+        3,
+        1,
+        5,
+        4
+      ],
+      "market_axis_agreement": true,
+      "market_top3_agreement": 3,
+      "market_data_available": true,
+      "grade": "S",
+      "action_label": "買い",
+      "action_reason": "疑い深い吾輩でも、この並びには逆らいにくい。森川康輔中心。",
+      "story": "競輪ばかり見ていると、こういう細かい差が気になって仕方ない。\nまだ場が荒れきる前なら、素直な脚順を軽く扱わない。\n森川康輔は競走得点75.24、直近10走は1着5回・3着内7回、平均2.2着、脚質は両型。ここを軸評価の土台にした。\n直近の決まり手記録は逃3回・捲3回・差3回。どの形で勝ち切っているかも指数へ入れた。\n鉄脚指数は森川康輔120.0、國井裕樹104.5で差は15.6。相手筆頭は國井裕樹とした。\n立川は400m、みなし直線58m。過去集計では差が48.9%で最多、この傾向と脚質の噛み合わせまで見た。\n森川康輔は自力も追走も選べるタイプ。ここは脚の出しどころが合う。\n変なひねりは要らない。素直に見た者が、最後に少し笑う番組である。\n市場オッズの中心は2番。博士の軸と一致、上位3車の重なりは3車。",
+      "bank_profile": {
+        "bank": 400,
+        "races": 4797,
+        "rates": {
+          "差": 48.9,
+          "捲": 29.1,
+          "逃": 22.0
+        },
+        "opened_year": 1951,
+        "straight_m": 58.0,
+        "max_cant": "31度13分06秒",
+        "character": "標準的な400m走路。脚質だけでなく、ラインと仕掛けどころを合わせて見たい。",
+        "sources": [],
+        "insight": "集計上は差が最多。森川康輔は捲タイプだけに、得意な形へ持ち込めるかが鍵になる。"
+      },
+      "quality": 151.8,
+      "reasons": [
+        "市場オッズの中心は2番。博士の軸と一致、上位3車の重なりは3車。",
+        "疑い深い吾輩でも、この並びには逆らいにくい。森川康輔中心。",
+        "森川康輔は競走得点75.24、直近10走は1着5回・3着内7回、平均2.2着、脚質は両型。ここを軸評価の土台にした。",
+        "直近の決まり手記録は逃3回・捲3回・差3回。どの形で勝ち切っているかも指数へ入れた。",
+        "鉄脚指数は森川康輔120.0、國井裕樹104.5で差は15.6。相手筆頭は國井裕樹とした。",
+        "博士の軸は森川康輔"
+      ],
+      "top_entries": [
+        {
+          "umaban": 2,
+          "waku": 2,
+          "name": "森川康輔",
+          "score": 120.0,
+          "win_probability": 78.3,
+          "style": "両",
+          "signals": [
+            "コメント前向き",
+            "勝率上位",
+            "3着内安定"
+          ]
+        },
+        {
+          "umaban": 1,
+          "waku": 1,
+          "name": "國井裕樹",
+          "score": 104.5,
+          "win_probability": 7.9,
+          "style": "逃",
+          "signals": [
+            "コメント前向き"
+          ]
+        },
+        {
+          "umaban": 3,
+          "waku": 3,
+          "name": "古川大輔",
+          "score": 104.1,
+          "win_probability": 7.5,
+          "style": "両",
+          "signals": []
+        },
+        {
+          "umaban": 5,
+          "waku": 5,
+          "name": "林洋二",
+          "score": 96.8,
+          "win_probability": 2.6,
+          "style": "追",
+          "signals": []
+        },
+        {
+          "umaban": 4,
+          "waku": 4,
+          "name": "南蓮",
+          "score": 93.5,
+          "win_probability": 1.6,
+          "style": "追",
+          "signals": []
+        }
+      ],
+      "rank": 9,
+      "confidence_label": "合議本線"
+    },
+    {
+      "race_id": "202612146212",
+      "date": "20261214",
+      "venue": "広島",
+      "venue_cd": "62",
+      "race_no": 12,
+      "start_time": "16:15",
+      "schedule_label": "ナイター",
+      "prediction": [
+        1,
+        2,
+        5
+      ],
+      "trifecta": [
+        1,
+        2,
+        5
+      ],
+      "trio": [
+        1,
+        2,
+        5
+      ],
+      "exacta": [
+        1,
+        2
+      ],
+      "quinella": [
+        1,
+        2
+      ],
+      "wide": [
+        1,
+        2
+      ],
+      "frame_exacta": [],
+      "frame_quinella": [],
+      "axis_name": "松浦悠士",
+      "axis_win_estimate": 60.0,
+      "raw_axis_win_probability": 75.7,
+      "axis_gap": 14.0,
+      "opponent_gap": 4.2,
+      "chaos_score": 2.5,
+      "model_order": [
+        1,
+        7,
+        5,
+        2,
+        4
+      ],
+      "market_order": [
+        1,
+        2,
+        5,
+        6,
+        4
+      ],
+      "market_axis_agreement": true,
+      "market_top3_agreement": 3,
+      "market_data_available": true,
+      "grade": "S",
+      "action_label": "買い",
+      "action_reason": "出走表を三度見ても、最後は松浦悠士に戻る。軸はここである。",
+      "story": "朝から出走表を眺めていたが、広島のこの番組はじわじわ味が出る。\n灯りの下では脚色がよく見える。だが吾輩は、最後に残る形を見る。\n松浦悠士は競走得点116.00、直近10走は1着4回・3着内5回、平均2.6着、脚質は両型。ここを軸評価の土台にした。\n直近の決まり手記録は捲2回・差7回。どの形で勝ち切っているかも指数へ入れた。\n鉄脚指数は松浦悠士118.9、坂井洋104.9で差は14.0。相手筆頭は坂井洋とした。\n広島は400m、みなし直線57.9m。過去集計では差が52.8%で最多、この傾向と脚質の噛み合わせまで見た。\n松浦悠士は自分の仕事を知っている。こういう選手は予想の土台にしやすい。\n荒れ気配は強くない。こういう日は素直さがいちばん怖い武器になる。\n市場オッズの中心は1番。博士の軸と一致、上位3車の重なりは3車。",
+      "bank_profile": {
+        "bank": 400,
+        "races": 4660,
+        "rates": {
+          "差": 52.8,
+          "捲": 27.8,
+          "逃": 19.4
+        },
+        "opened_year": 1952,
+        "straight_m": 57.9,
+        "max_cant": "32度31分40秒",
+        "character": "標準的な400m走路。脚質だけでなく、ラインと仕掛けどころを合わせて見たい。",
+        "sources": [],
+        "insight": "集計上は差が最多。松浦悠士は捲タイプだけに、得意な形へ持ち込めるかが鍵になる。"
+      },
+      "quality": 150.97,
+      "reasons": [
+        "市場オッズの中心は1番。博士の軸と一致、上位3車の重なりは3車。",
+        "出走表を三度見ても、最後は松浦悠士に戻る。軸はここである。",
+        "松浦悠士は競走得点116.00、直近10走は1着4回・3着内5回、平均2.6着、脚質は両型。ここを軸評価の土台にした。",
+        "直近の決まり手記録は捲2回・差7回。どの形で勝ち切っているかも指数へ入れた。",
+        "鉄脚指数は松浦悠士118.9、坂井洋104.9で差は14.0。相手筆頭は坂井洋とした。",
+        "博士の軸は松浦悠士"
+      ],
+      "top_entries": [
+        {
+          "umaban": 1,
+          "waku": 1,
+          "name": "松浦悠士",
+          "score": 118.9,
+          "win_probability": 75.7,
+          "style": "両",
+          "signals": [
+            "勝率上位",
+            "3着内安定"
+          ]
+        },
+        {
+          "umaban": 2,
+          "waku": 2,
+          "name": "坂井洋",
+          "score": 104.9,
+          "win_probability": 9.7,
+          "style": "両",
+          "signals": []
+        },
+        {
+          "umaban": 5,
+          "waku": 5,
+          "name": "松岡辰泰",
+          "score": 100.7,
+          "win_probability": 5.3,
+          "style": "逃",
+          "signals": [
+            "3着内安定"
+          ]
+        },
+        {
+          "umaban": 7,
+          "waku": 6,
+          "name": "櫻井祐太郎",
+          "score": 100.1,
+          "win_probability": 4.8,
+          "style": "逃",
+          "signals": [
+            "勝率上位",
+            "3着内安定"
+          ]
+        },
+        {
+          "umaban": 6,
+          "waku": 6,
+          "name": "大川龍二",
+          "score": 94.1,
+          "win_probability": 2.0,
+          "style": "両",
+          "signals": []
+        }
+      ],
+      "rank": 10,
+      "confidence_label": "合議本線"
+    }
+  ],
+  "note_markdown": "鉄脚博士の競輪予想｜2026年12月14日 松戸2R 発走16:22 本日の一押し10本\n\n吾輩は鉄脚博士である。\n現代にまぎれて競輪ばかり眺めている、少し偏屈な男です。\n今日は全レースを比較し、博士の指数と市場オッズを重ねて10本に絞りました。\n市場オッズは10/10レースで反映済みです。\n買い目だけではなく、吾輩がどこで赤鉛筆を止めたのかも書きます。\n\n【本日のことわざ】\n三人寄れば文殊の知恵\n意味: 複数の考えを合わせれば、良い知恵が生まれる。\n競輪で言えば: 脚質、直近成績、バンク傾向。この三つを合わせて初めて買い目に筋が通ります。\n\n博士流今日の占い: 中吉。バンクとの相性に目を向けると、思わぬ筋が見えます。 ラッキー車番は1番、注目会場は松戸。\n\n先に数字を出します。盛りません。\n\n【現在の的中率】\n\n集計対象: 鉄脚博士の予想から結果が出た1702レース\n1着的中: 1082/1702（63.6%）\n3連単: 125/1701（7.3%）\n3連複: 306/1629（18.8%）\n2車単: 406/1702（23.9%）\n2車複: 529/1702（31.1%）\nワイド: 883/1702（51.9%）\n2枠単: 4/63（6.3%）\n2枠複: 9/63（14.3%）\n\n【前日的中実績】\n\n2026年12月13日の的中: 6/10\n※払戻金は100円購入時の金額です。\n・玉野 4R　3連複的中 290円 / ワイド的中 160円　☆予想: 1-3-2　→ 結果: 1-2-3\n・奈良 4R　3連単的中 1,290円 / 3連複的中 720円 / 2車単的中 130円 / 2車複的中 110円 / ワイド的中 100円　☆予想: 1-5-2　→ 結果: 1-5-2\n・静岡 5R　2車複的中 320円 / ワイド的中 160円　☆予想: 1-3-6　→ 結果: 3-1-4\n・静岡 4R　2車単的中 720円 / 2車複的中 550円 / ワイド的中 230円　☆予想: 1-6-4　→ 結果: 1-6-3\n・広島 12R　3連単的中 3,160円 / 3連複的中 1,650円 / 2車単的中 530円 / 2車複的中 380円 / ワイド的中 190円　☆予想: 1-3-2　→ 結果: 1-3-2\n・玉野 3R　2車単的中 490円 / 2車複的中 280円 / ワイド的中 160円　☆予想: 1-3-4　→ 結果: 1-3-6\n\nさて、今日も素直に見ます。\n脚力、近況、バンク、ラインに、市場オッズの集合知を加えて順位を決めます。\n無料部分では最上位1本だけ出します。残りの合議候補、買い目、理由は有料部分です。\n\n\n1. 松戸 2R 16:22発走\n判定: 買い S\n信頼区分: 合議本線\n指数差: 軸差 21.1 / 相手差 0.0\n予想: 1-3-7\n3連単候補: 1-3-7\n3連複候補: 1-3-7\n2車単候補: 1-3\n2車複候補: 1-3\nワイド候補: 1-3\n2枠単候補: 発売なし\n2枠複候補: 発売なし\n\n博士の見立て:\n\nぬるい茶を前にして見直した。こういうレースは人気より脚の置き場である。\nナイターの空気に浮かされず、番組の骨を見たい。\n小川佑希也は競走得点76.40、直近10走は1着5回・3着内9回、平均2.0着、脚質は逃型。ここを軸評価の土台にした。\n直近の決まり手記録は逃8回・捲2回。どの形で勝ち切っているかも指数へ入れた。\n鉄脚指数は小川佑希也122.4、浜田翔平101.3で差は21.1。相手筆頭は浜田翔平とした。\n松戸は333m、みなし直線38.2m。過去集計では差が37.5%で最多、この傾向と脚質の噛み合わせまで見た。\n小川佑希也は自分の仕事を知っている。こういう選手は予想の土台にしやすい。\n変なひねりは要らない。素直に見た者が、最後に少し笑う番組である。\n市場オッズの中心は1番。博士の軸と一致、上位3車の重なりは3車。\n\nバンクメモ:\n🚴松戸競輪場の特徴\n・333mバンク。\n・みなし直線は38.2m。\n・最大カントは29度44分42秒。\n・一周が短い短走路。仕掛けの遅れと位置取りの差が響きやすい。\n・過去6,939レースの決まり手: 差し37.5% / 捲り29.5% / 逃げ33.0%\n・博士の読み: 集計上は差が最多。小川佑希也は逃タイプだけに、得意な形へ持ち込めるかが鍵になる。\n\n理由:\n\n・市場オッズの中心は1番。博士の軸と一致、上位3車の重なりは3車。\n・吾輩の赤鉛筆はここで止まった。小川佑希也から素直に入る。\n・小川佑希也は競走得点76.40、直近10走は1着5回・3着内9回、平均2.0着、脚質は逃型。ここを軸評価の土台にした。\n・直近の決まり手記録は逃8回・捲2回。どの形で勝ち切っているかも指数へ入れた。\n\n## ここから先は\n有料部分では、本日の厳選10本の買い目候補と見解を出します。\n\n対象レース:\n・1. 松戸 2R\n・2. 静岡 2R\n・3. 小田原 5R\n・4. 広島 6R\n・5. 松戸 5R\n・6. 奈良 11R\n・7. 玉野 8R\n・8. 奈良 1R\n・9. 立川 3R\n・10. 広島 12R\n\nここから先は有料部分です。価格は200円です。\n\n【本日の厳選一覧】\n\n1. 松戸 2R 16:22発走\n判定: 買い S\n信頼区分: 合議本線\n指数差: 軸差 21.1 / 相手差 0.0\n予想: 1-3-7\n3連単候補: 1-3-7\n3連複候補: 1-3-7\n2車単候補: 1-3\n2車複候補: 1-3\nワイド候補: 1-3\n2枠単候補: 発売なし\n2枠複候補: 発売なし\n\n博士の見立て:\n\nぬるい茶を前にして見直した。こういうレースは人気より脚の置き場である。\nナイターの空気に浮かされず、番組の骨を見たい。\n小川佑希也は競走得点76.40、直近10走は1着5回・3着内9回、平均2.0着、脚質は逃型。ここを軸評価の土台にした。\n直近の決まり手記録は逃8回・捲2回。どの形で勝ち切っているかも指数へ入れた。\n鉄脚指数は小川佑希也122.4、浜田翔平101.3で差は21.1。相手筆頭は浜田翔平とした。\n松戸は333m、みなし直線38.2m。過去集計では差が37.5%で最多、この傾向と脚質の噛み合わせまで見た。\n小川佑希也は自分の仕事を知っている。こういう選手は予想の土台にしやすい。\n変なひねりは要らない。素直に見た者が、最後に少し笑う番組である。\n市場オッズの中心は1番。博士の軸と一致、上位3車の重なりは3車。\n\nバンクメモ:\n🚴松戸競輪場の特徴\n・333mバンク。\n・みなし直線は38.2m。\n・最大カントは29度44分42秒。\n・一周が短い短走路。仕掛けの遅れと位置取りの差が響きやすい。\n・過去6,939レースの決まり手: 差し37.5% / 捲り29.5% / 逃げ33.0%\n・博士の読み: 集計上は差が最多。小川佑希也は逃タイプだけに、得意な形へ持ち込めるかが鍵になる。\n\n理由:\n\n・市場オッズの中心は1番。博士の軸と一致、上位3車の重なりは3車。\n・吾輩の赤鉛筆はここで止まった。小川佑希也から素直に入る。\n・小川佑希也は競走得点76.40、直近10走は1着5回・3着内9回、平均2.0着、脚質は逃型。ここを軸評価の土台にした。\n・直近の決まり手記録は逃8回・捲2回。どの形で勝ち切っているかも指数へ入れた。\n・鉄脚指数は小川佑希也122.4、浜田翔平101.3で差は21.1。相手筆頭は浜田翔平とした。\n・博士の軸は小川佑希也\n\n2. 静岡 2R 21:00発走\n判定: 買い S\n信頼区分: 合議本線\n指数差: 軸差 22.3 / 相手差 2.1\n予想: 1-4-5\n3連単候補: 1-4-5\n3連複候補: 1-4-5\n2車単候補: 1-4\n2車複候補: 1-4\nワイド候補: 1-4\n2枠単候補: 発売なし\n2枠複候補: 発売なし\n\n博士の見立て:\n\n静岡の番組表を開いた瞬間、少し眉が動いた。これは捨て置けない。\n夜の番組は気配が軽い選手を買いたくなるが、ここは数字の芯を優先する。\n坂本敏也は競走得点71.25、直近10走は1着4回・3着内8回、平均2.4着、脚質は両型。ここを軸評価の土台にした。\n直近の決まり手記録は逃8回・捲2回。どの形で勝ち切っているかも指数へ入れた。\n鉄脚指数は坂本敏也122.1、畠山裕行99.7で差は22.3。相手筆頭は畠山裕行とした。\n静岡は400m、みなし直線56.4m。過去集計では差が49.6%で最多、この傾向と脚質の噛み合わせまで見た。\n脚の使い方を見ると、坂本敏也はこの並びで窮屈になりにくい。\n穴の影は濃くない。吾輩はここで無理に物語を作らない。\n市場オッズの中心は1番。博士の軸と一致、上位3車の重なりは2車。\n\nバンクメモ:\n🚴静岡競輪場の特徴\n・400mバンク。\n・みなし直線は56.4m。\n・最大カントは30度43分22秒。\n・標準的な400m走路。脚質だけでなく、ラインと仕掛けどころを合わせて見たい。\n・過去7,038レースの決まり手: 差し49.6% / 捲り29.5% / 逃げ20.7%\n・博士の読み: 集計上は差が最多。坂本敏也は捲タイプだけに、得意な形へ持ち込めるかが鍵になる。\n\n理由:\n\n・市場オッズの中心は1番。博士の軸と一致、上位3車の重なりは2車。\n・ここで妙な小細工をすると、かえって外す。坂本敏也の頭を厚く見る。\n・坂本敏也は競走得点71.25、直近10走は1着4回・3着内8回、平均2.4着、脚質は両型。ここを軸評価の土台にした。\n・直近の決まり手記録は逃8回・捲2回。どの形で勝ち切っているかも指数へ入れた。\n・鉄脚指数は坂本敏也122.1、畠山裕行99.7で差は22.3。相手筆頭は畠山裕行とした。\n・博士の軸は坂本敏也\n\n3. 小田原 5R 12:44発走\n判定: 買い S\n信頼区分: 合議本線\n指数差: 軸差 23.1 / 相手差 0.3\n予想: 2-7-3\n3連単候補: 2-7-3\n3連複候補: 2-3-7\n2車単候補: 2-7\n2車複候補: 2-7\nワイド候補: 2-7\n2枠単候補: 発売なし\n2枠複候補: 発売なし\n\n博士の見立て:\n\n妙に整いすぎたレースより、少し癖のある番組の方が本音を出す。\n早めの時間帯は変に欲を出さず、形が見えるところから入る。\n山中秀将は競走得点89.75、直近10走は1着9回・3着内10回、平均1.2着、脚質は逃型。ここを軸評価の土台にした。\n直近の決まり手記録は逃2回・捲6回・差1回。どの形で勝ち切っているかも指数へ入れた。\n鉄脚指数は山中秀将122.3、高野信元99.2で差は23.1。相手筆頭は高野信元とした。\n小田原は333m、みなし直線36.1m。過去集計では差が43.5%で最多、この傾向と脚質の噛み合わせまで見た。\n山中秀将は自分の仕事を知っている。こういう選手は予想の土台にしやすい。\n穴の影は濃くない。吾輩はここで無理に物語を作らない。\n市場オッズの中心は2番。博士の軸と一致、上位3車の重なりは2車。\n\nバンクメモ:\n🚴小田原競輪場の特徴\n・333mバンク。\n・みなし直線は36.1m。\n・最大カントは35度34分12秒。\n・一周が短い短走路。仕掛けの遅れと位置取りの差が響きやすい。\n・過去6,092レースの決まり手: 差し43.5% / 捲り33.7% / 逃げ22.8%\n・博士の読み: 集計上は差が最多。山中秀将は逃タイプだけに、得意な形へ持ち込めるかが鍵になる。\n\n理由:\n\n・市場オッズの中心は2番。博士の軸と一致、上位3車の重なりは2車。\n・山中秀将の数字だけが、紙の上で妙に静かに光っている。ここは逆らわない。\n・山中秀将は競走得点89.75、直近10走は1着9回・3着内10回、平均1.2着、脚質は逃型。ここを軸評価の土台にした。\n・直近の決まり手記録は逃2回・捲6回・差1回。どの形で勝ち切っているかも指数へ入れた。\n・鉄脚指数は山中秀将122.3、高野信元99.2で差は23.1。相手筆頭は高野信元とした。\n・博士の軸は山中秀将\n\n4. 広島 6R 13:23発走\n判定: 買い S\n信頼区分: 合議本線\n指数差: 軸差 22.0 / 相手差 1.1\n予想: 7-1-3\n3連単候補: 7-1-3\n3連複候補: 1-3-7\n2車単候補: 7-1\n2車複候補: 1-7\nワイド候補: 7-1\n2枠単候補: 発売なし\n2枠複候補: 発売なし\n\n博士の見立て:\n\n朝から出走表を眺めていたが、広島のこの番組はじわじわ味が出る。\n日中の番組は淡々とした顔をしている。こういう時ほど基本が効く。\n一戸康宏は競走得点102.95、直近10走は1着3回・3着内8回、平均2.6着、脚質は両型。ここを軸評価の土台にした。\n直近の決まり手記録は逃1回・捲7回・差2回。どの形で勝ち切っているかも指数へ入れた。\n鉄脚指数は一戸康宏122.1、明田春喜100.2で差は22.0。相手筆頭は明田春喜とした。\n広島は400m、みなし直線57.9m。過去集計では差が52.8%で最多、この傾向と脚質の噛み合わせまで見た。\n一戸康宏の脚質なら、流れが少し早くても我慢が利く。\n荒れ気配は強くない。こういう日は素直さがいちばん怖い武器になる。\n市場オッズの中心は7番。博士の軸と一致、上位3車の重なりは2車。\n\nバンクメモ:\n🚴広島競輪場の特徴\n・400mバンク。\n・みなし直線は57.9m。\n・最大カントは32度31分40秒。\n・標準的な400m走路。脚質だけでなく、ラインと仕掛けどころを合わせて見たい。\n・過去4,660レースの決まり手: 差し52.8% / 捲り27.8% / 逃げ19.4%\n・博士の読み: 集計上は差が最多。一戸康宏は捲タイプだけに、得意な形へ持ち込めるかが鍵になる。\n\n理由:\n\n・市場オッズの中心は7番。博士の軸と一致、上位3車の重なりは2車。\n・出走表を三度見ても、最後は一戸康宏に戻る。軸はここである。\n・一戸康宏は競走得点102.95、直近10走は1着3回・3着内8回、平均2.6着、脚質は両型。ここを軸評価の土台にした。\n・直近の決まり手記録は逃1回・捲7回・差2回。どの形で勝ち切っているかも指数へ入れた。\n・鉄脚指数は一戸康宏122.1、明田春喜100.2で差は22.0。相手筆頭は明田春喜とした。\n・博士の軸は一戸康宏\n\n5. 松戸 5R 17:37発走\n判定: 買い S\n信頼区分: 合議本線\n指数差: 軸差 16.2 / 相手差 5.0\n予想: 4-2-7\n3連単候補: 4-2-7\n3連複候補: 2-4-7\n2車単候補: 4-2\n2車複候補: 2-4\nワイド候補: 4-2\n2枠単候補: 発売なし\n2枠複候補: 発売なし\n\n博士の見立て:\n\n何度も紙片に書いたが、最後に残ったのはこの並びだった。\n灯りの下では脚色がよく見える。だが吾輩は、最後に残る形を見る。\n高木萌那は競走得点56.68、直近10走は1着7回・3着内10回、平均1.5着、脚質は逃型。ここを軸評価の土台にした。\n直近の決まり手記録は捲8回・差2回。どの形で勝ち切っているかも指数へ入れた。\n鉄脚指数は高木萌那121.0、吉村早耶香104.8で差は16.2。相手筆頭は吉村早耶香とした。\n松戸は333m、みなし直線38.2m。過去集計では差が37.5%で最多、この傾向と脚質の噛み合わせまで見た。\n高木萌那の脚質なら、流れが少し早くても我慢が利く。\n荒れ気配は強くない。こういう日は素直さがいちばん怖い武器になる。\n市場オッズの中心は4番。博士の軸と一致、上位3車の重なりは3車。\n\nバンクメモ:\n🚴松戸競輪場の特徴\n・333mバンク。\n・みなし直線は38.2m。\n・最大カントは29度44分42秒。\n・一周が短い短走路。仕掛けの遅れと位置取りの差が響きやすい。\n・過去6,939レースの決まり手: 差し37.5% / 捲り29.5% / 逃げ33.0%\n・博士の読み: 集計上は差が最多。高木萌那は逃タイプだけに、得意な形へ持ち込めるかが鍵になる。\n\n理由:\n\n・市場オッズの中心は4番。博士の軸と一致、上位3車の重なりは3車。\n・出走表を三度見ても、最後は高木萌那に戻る。軸はここである。\n・高木萌那は競走得点56.68、直近10走は1着7回・3着内10回、平均1.5着、脚質は逃型。ここを軸評価の土台にした。\n・直近の決まり手記録は捲8回・差2回。どの形で勝ち切っているかも指数へ入れた。\n・鉄脚指数は高木萌那121.0、吉村早耶香104.8で差は16.2。相手筆頭は吉村早耶香とした。\n・博士の軸は高木萌那\n\n6. 奈良 11R 20:01発走\n判定: 買い S\n信頼区分: 合議本線\n指数差: 軸差 14.9 / 相手差 5.1\n予想: 7-1-3\n3連単候補: 7-1-3\n3連複候補: 1-3-7\n2車単候補: 7-1\n2車複候補: 1-7\nワイド候補: 7-1\n2枠単候補: 発売なし\n2枠複候補: 発売なし\n\n博士の見立て:\n\n数字は無口だが、時々こちらをじっと見る。今日のこの番組がそれである。\nナイターの空気に浮かされず、番組の骨を見たい。\n杉浦侑吾は競走得点110.74、直近10走は1着5回・3着内10回、平均1.6着、脚質は逃型。ここを軸評価の土台にした。\n直近の決まり手記録は逃6回・捲3回・差1回。どの形で勝ち切っているかも指数へ入れた。\n鉄脚指数は杉浦侑吾120.5、東矢圭吾105.6で差は14.9。相手筆頭は東矢圭吾とした。\n奈良は333m、みなし直線38m。過去集計では差が39.1%で最多、この傾向と脚質の噛み合わせまで見た。\n杉浦侑吾の脚質なら、流れが少し早くても我慢が利く。\n変なひねりは要らない。素直に見た者が、最後に少し笑う番組である。\n市場オッズの中心は7番。博士の軸と一致、上位3車の重なりは3車。\n\nバンクメモ:\n🚴奈良競輪場の特徴\n・333mバンク。\n・みなし直線は38m。\n・最大カントは33度25分47秒。\n・一周が短い短走路。仕掛けの遅れと位置取りの差が響きやすい。\n・過去10,630レースの決まり手: 差し39.1% / 捲り29.6% / 逃げ31.3%\n・博士の読み: 集計上は差が最多。杉浦侑吾は逃タイプだけに、得意な形へ持ち込めるかが鍵になる。\n\n理由:\n\n・市場オッズの中心は7番。博士の軸と一致、上位3車の重なりは3車。\n・吾輩の赤鉛筆はここで止まった。杉浦侑吾から素直に入る。\n・杉浦侑吾は競走得点110.74、直近10走は1着5回・3着内10回、平均1.6着、脚質は逃型。ここを軸評価の土台にした。\n・直近の決まり手記録は逃6回・捲3回・差1回。どの形で勝ち切っているかも指数へ入れた。\n・鉄脚指数は杉浦侑吾120.5、東矢圭吾105.6で差は14.9。相手筆頭は東矢圭吾とした。\n・博士の軸は杉浦侑吾\n\n7. 玉野 8R 23:10発走\n判定: 買い S\n信頼区分: 合議本線\n指数差: 軸差 11.3 / 相手差 10.9\n予想: 1-2-4\n3連単候補: 1-2-4\n3連複候補: 1-2-4\n2車単候補: 1-2\n2車複候補: 1-2\nワイド候補: 1-2\n2枠単候補: 発売なし\n2枠複候補: 発売なし\n\n博士の見立て:\n\n妙に整いすぎたレースより、少し癖のある番組の方が本音を出す。\n夜の番組は気配が軽い選手を買いたくなるが、ここは数字の芯を優先する。\n渡邊諒馬は競走得点80.11、直近10走は1着8回・3着内10回、平均1.3着、脚質は逃型。ここを軸評価の土台にした。\n直近の決まり手記録は逃4回・捲5回。どの形で勝ち切っているかも指数へ入れた。\n鉄脚指数は渡邊諒馬119.9、庄子琢心108.6で差は11.3。相手筆頭は庄子琢心とした。\n玉野は400m、みなし直線47.9m。過去集計では差が47.3%で最多、この傾向と脚質の噛み合わせまで見た。\n渡邊諒馬の脚質なら、流れが少し早くても我慢が利く。\n穴の影は濃くない。吾輩はここで無理に物語を作らない。\n市場オッズの中心は1番。博士の軸と一致、上位3車の重なりは3車。\n\nバンクメモ:\n🚴玉野競輪場の特徴\n・400mバンク。\n・みなし直線は47.9m。\n・最大カントは30度37分33秒。\n・標準的な400m走路。脚質だけでなく、ラインと仕掛けどころを合わせて見たい。\n・過去14,030レースの決まり手: 差し47.3% / 捲り29.7% / 逃げ22.8%\n・博士の読み: 集計上は差が最多。渡邊諒馬は逃タイプだけに、得意な形へ持ち込めるかが鍵になる。\n\n理由:\n\n・市場オッズの中心は1番。博士の軸と一致、上位3車の重なりは3車。\n・渡邊諒馬の数字だけが、紙の上で妙に静かに光っている。ここは逆らわない。\n・渡邊諒馬は競走得点80.11、直近10走は1着8回・3着内10回、平均1.3着、脚質は逃型。ここを軸評価の土台にした。\n・直近の決まり手記録は逃4回・捲5回。どの形で勝ち切っているかも指数へ入れた。\n・鉄脚指数は渡邊諒馬119.9、庄子琢心108.6で差は11.3。相手筆頭は庄子琢心とした。\n・博士の軸は渡邊諒馬\n\n8. 奈良 1R 15:45発走\n判定: 買い S\n信頼区分: 合議本線\n指数差: 軸差 16.2 / 相手差 2.4\n予想: 4-1-3\n3連単候補: 4-1-3\n3連複候補: 1-3-4\n2車単候補: 4-1\n2車複候補: 1-4\nワイド候補: 4-1\n2枠単候補: 発売なし\n2枠複候補: 発売なし\n\n博士の見立て:\n\n世間は忙しいが、吾輩の一日は出走表で始まる。この一戦は足を止めて見たい。\n日中の番組は淡々とした顔をしている。こういう時ほど基本が効く。\n水谷将司は競走得点90.08、直近10走は1着4回・3着内8回、平均2.4着、脚質は追型。ここを軸評価の土台にした。\n直近の決まり手記録は差9回。どの形で勝ち切っているかも指数へ入れた。\n鉄脚指数は水谷将司120.9、泉谷元樹104.6で差は16.2。相手筆頭は泉谷元樹とした。\n奈良は333m、みなし直線38m。過去集計では差が39.1%で最多、この傾向と脚質の噛み合わせまで見た。\n水谷将司は自分の仕事を知っている。こういう選手は予想の土台にしやすい。\n荒れ気配は強くない。こういう日は素直さがいちばん怖い武器になる。\n市場オッズの中心は4番。博士の軸と一致、上位3車の重なりは2車。\n\nバンクメモ:\n🚴奈良競輪場の特徴\n・333mバンク。\n・みなし直線は38m。\n・最大カントは33度25分47秒。\n・一周が短い短走路。仕掛けの遅れと位置取りの差が響きやすい。\n・過去10,630レースの決まり手: 差し39.1% / 捲り29.6% / 逃げ31.3%\n・博士の読み: 集計上は差が最も多い。水谷将司の脚質とバンク傾向が重なる点を買う。\n\n理由:\n\n・市場オッズの中心は4番。博士の軸と一致、上位3車の重なりは2車。\n・出走表を三度見ても、最後は水谷将司に戻る。軸はここである。\n・水谷将司は競走得点90.08、直近10走は1着4回・3着内8回、平均2.4着、脚質は追型。ここを軸評価の土台にした。\n・直近の決まり手記録は差9回。どの形で勝ち切っているかも指数へ入れた。\n・鉄脚指数は水谷将司120.9、泉谷元樹104.6で差は16.2。相手筆頭は泉谷元樹とした。\n・博士の軸は水谷将司\n\n9. 立川 3R 09:31発走\n判定: 買い S\n信頼区分: 合議本線\n指数差: 軸差 15.6 / 相手差 0.4\n予想: 2-1-3\n3連単候補: 2-1-3\n3連複候補: 1-2-3\n2車単候補: 2-1\n2車複候補: 1-2\nワイド候補: 2-1\n2枠単候補: 発売なし\n2枠複候補: 発売なし\n\n博士の見立て:\n\n競輪ばかり見ていると、こういう細かい差が気になって仕方ない。\nまだ場が荒れきる前なら、素直な脚順を軽く扱わない。\n森川康輔は競走得点75.24、直近10走は1着5回・3着内7回、平均2.2着、脚質は両型。ここを軸評価の土台にした。\n直近の決まり手記録は逃3回・捲3回・差3回。どの形で勝ち切っているかも指数へ入れた。\n鉄脚指数は森川康輔120.0、國井裕樹104.5で差は15.6。相手筆頭は國井裕樹とした。\n立川は400m、みなし直線58m。過去集計では差が48.9%で最多、この傾向と脚質の噛み合わせまで見た。\n森川康輔は自力も追走も選べるタイプ。ここは脚の出しどころが合う。\n変なひねりは要らない。素直に見た者が、最後に少し笑う番組である。\n市場オッズの中心は2番。博士の軸と一致、上位3車の重なりは3車。\n\nバンクメモ:\n🚴立川競輪場の特徴\n・400mバンク。\n・みなし直線は58m。\n・最大カントは31度13分06秒。\n・標準的な400m走路。脚質だけでなく、ラインと仕掛けどころを合わせて見たい。\n・過去4,797レースの決まり手: 差し48.9% / 捲り29.1% / 逃げ22.0%\n・博士の読み: 集計上は差が最多。森川康輔は捲タイプだけに、得意な形へ持ち込めるかが鍵になる。\n\n理由:\n\n・市場オッズの中心は2番。博士の軸と一致、上位3車の重なりは3車。\n・疑い深い吾輩でも、この並びには逆らいにくい。森川康輔中心。\n・森川康輔は競走得点75.24、直近10走は1着5回・3着内7回、平均2.2着、脚質は両型。ここを軸評価の土台にした。\n・直近の決まり手記録は逃3回・捲3回・差3回。どの形で勝ち切っているかも指数へ入れた。\n・鉄脚指数は森川康輔120.0、國井裕樹104.5で差は15.6。相手筆頭は國井裕樹とした。\n・博士の軸は森川康輔\n\n10. 広島 12R 16:15発走\n判定: 買い S\n信頼区分: 合議本線\n指数差: 軸差 14.0 / 相手差 4.2\n予想: 1-2-5\n3連単候補: 1-2-5\n3連複候補: 1-2-5\n2車単候補: 1-2\n2車複候補: 1-2\nワイド候補: 1-2\n2枠単候補: 発売なし\n2枠複候補: 発売なし\n\n博士の見立て:\n\n朝から出走表を眺めていたが、広島のこの番組はじわじわ味が出る。\n灯りの下では脚色がよく見える。だが吾輩は、最後に残る形を見る。\n松浦悠士は競走得点116.00、直近10走は1着4回・3着内5回、平均2.6着、脚質は両型。ここを軸評価の土台にした。\n直近の決まり手記録は捲2回・差7回。どの形で勝ち切っているかも指数へ入れた。\n鉄脚指数は松浦悠士118.9、坂井洋104.9で差は14.0。相手筆頭は坂井洋とした。\n広島は400m、みなし直線57.9m。過去集計では差が52.8%で最多、この傾向と脚質の噛み合わせまで見た。\n松浦悠士は自分の仕事を知っている。こういう選手は予想の土台にしやすい。\n荒れ気配は強くない。こういう日は素直さがいちばん怖い武器になる。\n市場オッズの中心は1番。博士の軸と一致、上位3車の重なりは3車。\n\nバンクメモ:\n🚴広島競輪場の特徴\n・400mバンク。\n・みなし直線は57.9m。\n・最大カントは32度31分40秒。\n・標準的な400m走路。脚質だけでなく、ラインと仕掛けどころを合わせて見たい。\n・過去4,660レースの決まり手: 差し52.8% / 捲り27.8% / 逃げ19.4%\n・博士の読み: 集計上は差が最多。松浦悠士は捲タイプだけに、得意な形へ持ち込めるかが鍵になる。\n\n理由:\n\n・市場オッズの中心は1番。博士の軸と一致、上位3車の重なりは3車。\n・出走表を三度見ても、最後は松浦悠士に戻る。軸はここである。\n・松浦悠士は競走得点116.00、直近10走は1着4回・3着内5回、平均2.6着、脚質は両型。ここを軸評価の土台にした。\n・直近の決まり手記録は捲2回・差7回。どの形で勝ち切っているかも指数へ入れた。\n・鉄脚指数は松浦悠士118.9、坂井洋104.9で差は14.0。相手筆頭は坂井洋とした。\n・博士の軸は松浦悠士\n\n【最後に】\n的中率はそのまま載せています。良い日も悪い日も数字を見て、予想精度を少しずつ上げていきます。\n\n#競輪 #競輪予想 #鉄脚博士 #本日の一押し #競輪好き #競輪データ #データ予想 #車券予想 #3連単予想 #2車単予想 #ワイド予想 #競輪場 #競輪ファン #今日の競輪 #KEIRIN"
+}
